@@ -5,17 +5,35 @@ completed work. Record actual progress and evidence without backdating work.
 
 ## Week 1: 2026-08-24 to 2026-08-30
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+Retrospective recorded September 27 from the project owner's account. The
+owner described weeks 1-2 together; no finer daily breakdown is asserted.
+
+- Work: researched a suitable class project problem and established baseline
+  development setup, including GitHub and VS Code.
+- Evidence/review: project owner supplied this account on September 27.
+  No contemporaneous commits, command results, or research citations were supplied.
+  GitHub records this repository's creation as September 14 (America/Los_Angeles),
+  so early GitHub setup is not a claim that this repository existed in this week.
+- Tracking: [weekly issue #21](https://github.com/Michael-Kowata/ITC-492/issues/21).
+- Blockers/schedule: no specific blockers were reported for this period;
+  milestone dates are planning targets, not completion evidence.
+- Next steps at the time: continue narrowing scope and establishing project structure.
 
 ## Week 2: 2026-08-31 to 2026-09-06
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+Retrospective recorded September 27 from the project owner's account. The
+owner described weeks 1-2 together; no finer daily breakdown is asserted.
+
+- Work: researched a suitable class project problem and established baseline
+  development setup, including GitHub and VS Code.
+- Evidence/review: project owner supplied this account on September 27.
+  No contemporaneous commits, command results, or research citations were supplied.
+  GitHub records this repository's creation as September 14 (America/Los_Angeles),
+  so early GitHub setup is not a claim that this repository existed in this week.
+- Tracking: [weekly issue #22](https://github.com/Michael-Kowata/ITC-492/issues/22).
+- Blockers/schedule: no specific blockers were reported for this period;
+  milestone dates are planning targets, not completion evidence.
+- Next steps at the time: continue narrowing scope and establishing project structure.
 
 ## Week 3: 2026-09-07 to 2026-09-13
 
