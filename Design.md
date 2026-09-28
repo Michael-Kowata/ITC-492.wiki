@@ -5,12 +5,12 @@ Status: scope confirmed; implementation and technology selection pending.
 ## Problem and Scope
 
 Help an instructor turn a saved roster screenshot into a Google Sheet with
-one separate Google Form per student. Begin with a command-line script, one
+one separate Google Form per student. Begin with a Google Sheets-bound JavaScript Apps Script project, one
 roster layout, one existing form template, and one Google account.
 
-The user reviews and corrects OCR output before any Google resources are
+The user reviews and corrects OCR output before output rosters and student forms are
 created. Each form has the student's name in its title and its own responses.
-Automatic screen capture, email delivery, response aggregation, and a web UI
+Automatic screen capture, email delivery, response aggregation, and a standalone web app
 are deferred. The script does not make the roster publicly accessible.
 
 ## Architecture
@@ -20,7 +20,7 @@ template copies -> corresponding responder links written to the sheet.
 
 Track a stable roster entry ID, name, form ID, responder URL, and completion
 status for each row. Names are display values, not unique identifiers. Store
-run progress locally so a failed write or retry can reconcile existing copies
+run progress in persistent cloud storage selected in M2 so a failed write or retry can reconcile existing copies
 before creating anything new. Form copying, responder access, and authentication
 must be proven in sandbox experiments before implementation choices are final.
 
@@ -46,3 +46,15 @@ respondent restrictions depend on the selected Google account and form settings.
 | Date | Decision | Alternatives and evidence | Related issue |
 | --- | --- | --- | --- |
 | 2026-09-20 | Separate form per student | User confirmed independent forms; shared prefilled links are excluded | Pending |
+
+## Sidebar Upload Baseline (2026-09-27)
+
+A control spreadsheet hosts the custom menu, HTML sidebar, and roster review
+staging tab. Upload a PNG or JPEG directly from the computer; no manual Drive
+upload is required. After approval, generate a separate roster spreadsheet
+and one template-based form per student.
+
+OCR may require temporary Drive resources. M2 will select OCR, authorization
+scopes, upload limits, persistent cloud run state, and cleanup on success,
+failure, or cancellation. M3 implements upload and review. No OCR results are
+claimed and milestone dates are unchanged.
