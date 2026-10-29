@@ -1,5 +1,26 @@
 # Design
 
+## M2 Workflow Clarification: October 29, 2026
+
+The operator first supplies the template Form owner/editor link and the Drive
+folder for copies. Validate resource types and permissions and display the
+resolved names before accepting the screenshot. After OCR, retain staging-tab
+review and explicit approval before generating outputs.
+
+Proposed default: place the separate output roster in the same folder. Snapshot
+template/folder IDs per run; track entry IDs independently of names, form IDs,
+responder URLs, and partial status. Reconcile ambiguous creation results before
+retrying to avoid duplicate copies.
+
+Creating a form is distinct from publishing it and confirming intended respondent
+access. Keep audience policy configurable pending confirmation; do not silently
+widen access or publicly share the roster/folder. Link distribution stays with
+the operator's existing class workflow. Actual permissions, cleanup, cloud state,
+and retry mechanics remain M2 trials, not implemented behavior.
+
+[Detailed design at commit 42ab41e](https://github.com/Michael-Kowata/ITC-492/blob/42ab41e/docs/architecture.md).
+Issue #8 remains in progress; no OCR or Google integration results are claimed.
+
 Status: scope confirmed; implementation and technology selection pending.
 
 ## Problem and Scope
