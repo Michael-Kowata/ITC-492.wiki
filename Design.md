@@ -1,5 +1,25 @@
 # Design
 
+## Instructor Usability: October 30, 2026
+
+Multiple non-technical instructors will use independent copies of a reusable
+control spreadsheet, each with its own settings and run records. Shared concurrent
+use is deferred. Routine users must not edit source code or supply resource IDs.
+
+The guided sidebar covers setup (confirm template/folder names and authorization),
+upload, staging-tab review with an approved count, explicit generation with
+progress, and results with a roster link and retry for failed entries. Require
+labeled keyboard-accessible controls, textual status, and actionable errors.
+Distribution copies must not contain prior roster data or private configuration.
+
+M2 reviews the interface walkthrough, first-use setup, and copy isolation.
+Formative evaluation will observe a non-technical instructor completing a
+representative task with brief written instructions and no developer coaching.
+Record mistakes, help requests, completion, time, and feedback; no usability
+results or implemented interface are claimed yet. Requirements R13-R15 and the
+paper now describe these criteria. Issues #8, #10, #12, #16, #17, and #18 track
+design, implementation, evaluation, and instructions.
+
 ## M2 Workflow Clarification: October 29, 2026
 
 The operator first supplies the template Form owner/editor link and the Drive
