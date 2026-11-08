@@ -1,5 +1,10 @@
 # Project Timeline
 
+November 8 checkpoint: M2 remains open past its November 4 target. Initial M3
+extraction work overlaps M2; editable review is not implemented. No due dates
+changed at this checkpoint. December 7 remains the final target. See
+[repository timeline](https://github.com/Michael-Kowata/ITC-492/blob/0476263/docs/milestones.md).
+
 ## Revised Baseline: October 28, 2026
 
 The project owner confirmed **December 7, 2026** as the final delivery date,

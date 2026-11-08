@@ -1,5 +1,18 @@
 # Design
 
+## Current Checkpoint: November 8, 2026
+
+Sidebar upload and server-side Cloud Vision TEXT_DETECTION are implemented and
+owner-tested; review and generation remain planned. Exclude IT Support and
+Instructor entries after review; preserve `- IP`, with in-person entries first
+and source order retained within attendance groups. Manual distribution handles
+in-person-first testing, not automatic access gating. Flag split suffixes for
+review rather than silently guessing. The approved sample expects 17 students.
+
+[Current design](https://github.com/Michael-Kowata/ITC-492/blob/0476263/docs/architecture.md).
+The dated notes below preserve earlier planning status; their pending-implementation
+statements do not override this checkpoint. State storage and recovery are still open.
+
 ## Instructor Usability: October 30, 2026
 
 Multiple non-technical instructors will use independent copies of a reusable

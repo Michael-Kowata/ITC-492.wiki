@@ -106,10 +106,19 @@ state at the time of that work. Remote issue and milestone setup remains pending
 
 ## Week 11: 2026-11-02 to 2026-11-08
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+- November 8 checkpoint: sidebar upload and Cloud Vision OCR are implemented;
+  the owner reported successful testing and supplied raw output.
+- Evidence: [checkpoint 0476263](https://github.com/Michael-Kowata/ITC-492/commit/0476263),
+  [OCR comparison](https://github.com/Michael-Kowata/ITC-492/tree/0476263/sandbox/google-cloud-vision/observations).
+  Related issues: #8, #9, #10, #11; weekly report #31. This records the checkpoint,
+  not a claim that all implementation occurred within this reporting week.
+- Checks: 18/19 exact display-row matches in owner-supplied output; split IP
+  suffix requires review. 88 mocked assertions passed using injected V8 source.
+  Native Node/CI and PDF compilation unavailable; run timing not recorded.
+- Schedule: M2 remains open past November 4; initial M3 extraction overlaps it.
+  No deadline changes approved here; final target remains December 7.
+- Next: editable roster review, remaining Google integration trials, CI and
+  independent-copy checks. No Form generation or automatic attendance correction yet.
 
 ## Week 12: 2026-11-09 to 2026-11-15
 
