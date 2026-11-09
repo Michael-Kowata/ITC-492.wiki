@@ -1,5 +1,18 @@
 # Results
 
+## November 9 Review Checkpoint
+
+Owner reported successful review/approval, compact sidebar, and three-image
+batches. Approval summary: 17 included, 3 excluded raw rows, 2 in-person, 15 online.
+This is not independent usability/failure testing. Latest overlap skipping still
+needs live confirmation. No Form copies or respondent-access results exist yet.
+
+[Implementation/evidence checkpoint](https://github.com/Michael-Kowata/ITC-492/commit/cfdd35d),
+[final status reconciliation](https://github.com/Michael-Kowata/ITC-492/commit/f581525).
+All 167 assertions passed with mocked services/DOM via injected V8. Native Node/CI,
+browser rendering, PDF compilation, and independent live Google retests were not run.
+Checkpoint hashes archive source; the deployed version was not independently verified.
+
 ## November 8 OCR Checkpoint
 
 The owner tested sidebar setup and live Cloud Vision OCR and supplied raw text.

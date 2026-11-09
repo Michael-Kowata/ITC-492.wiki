@@ -122,10 +122,15 @@ state at the time of that work. Remote issue and milestone setup remains pending
 
 ## Week 12: 2026-11-09 to 2026-11-15
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+- Interim entry, November 9; this is not a completed-week report.
+- Work: reconciled naming policy, owner-tested review/batch status, and paper;
+  archived accumulated implementation in [cfdd35d](https://github.com/Michael-Kowata/ITC-492/commit/cfdd35d)
+  and status corrections in [f581525](https://github.com/Michael-Kowata/ITC-492/commit/f581525).
+  Not all archived implementation is claimed to have occurred this week.
+- Checks: 167 mocked assertions and whitespace checks passed; no native Node/CI
+  or PDF build. Latest overlap-skipping live check pending. Issues #11/#12/#14/#32.
+- Schedule: no due dates changed; M2 remains overdue, M3 incomplete, final December 7.
+- Next: remaining acceptance checks and Form-copy implementation with agreed naming.
 
 ## Week 13: 2026-11-16 to 2026-11-22
 

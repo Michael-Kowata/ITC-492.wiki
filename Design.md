@@ -1,5 +1,18 @@
 # Design
 
+## November 9 Naming and Review Policy
+
+Copied Form titles and Drive filenames will use `Student Name - Template Form Title`.
+Remove only the student's trailing `- IP`; retain roster attendance and priority,
+internal name hyphens, and the unchanged template. Snapshot the template title
+for retries and use entry/Form IDs, not titles, for identity. Creation is not yet implemented.
+
+Review/approval and three-image batches are owner-tested. Exact cross-image
+name/attendance overlaps are now skipped with one per-image count instead of
+unchecked rows; that latest change awaits live confirmation. Distinct same-name
+students may require manual addition. Same-image duplicates remain separate.
+These current decisions supersede earlier planning descriptions below.
+
 ## Current Checkpoint: November 8, 2026
 
 Sidebar upload and server-side Cloud Vision TEXT_DETECTION are implemented and

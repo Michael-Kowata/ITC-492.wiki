@@ -1,5 +1,10 @@
 # Student Roster Form Automation Wiki
 
+November 9 checkpoint: review/approval, compact sidebar, and three-image batches
+are owner-tested. Latest exact-overlap skipping awaits confirmation. Form copying
+is next; M2/M3 remain incomplete and dates are unchanged. The November 8 status
+below is historical. [Current source checkpoint](https://github.com/Michael-Kowata/ITC-492/commit/f581525).
+
 November 8 status: sidebar and Cloud Vision OCR are owner-tested. One sample
 matched 18/19 display rows exactly; roster review and output generation remain
 pending. M2 is past its target and remains open. See Results and Log for evidence.

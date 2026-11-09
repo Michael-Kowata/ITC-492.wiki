@@ -1,5 +1,9 @@
 # Project Timeline
 
+November 9: review/approval and batch progress archived; M2/M3 remain incomplete.
+M4 Form-copy naming now omits the trailing attendance marker in copied titles
+and filenames only. No dates changed; December 7 remains the final target.
+
 November 8 checkpoint: M2 remains open past its November 4 target. Initial M3
 extraction work overlaps M2; editable review is not implemented. No due dates
 changed at this checkpoint. December 7 remains the final target. See
