@@ -1,5 +1,25 @@
 # Design
 
+## Current Baseline: November 15, 2026
+
+Student IT staff operate one canonical control spreadsheet and bound script for
+the instructor's class, reused across sessions. The owner explicitly confirmed
+only one operator accesses it at a time. This supersedes independent instructor
+copies as the deployment model; document-scoped state is shared within this file.
+Routine users use the sidebar, not source edits or internal IDs.
+
+The organization controls the standard template and access policy. Preserve its
+settings and required name/email questions, which provide self-reported identity.
+Signed-out and external personal-account submissions are confirmed under the
+current configuration. The script must not independently impose sign-in.
+
+The owner confirmed canceling or finishing a review does not carry approval/state
+into the next review. Cross-document A/B edit/approval/cancellation isolation was
+also owner-tested. Neither check establishes simultaneous-user safety, another
+account's first-use authorization, or production generation/recovery behavior.
+The two-student sandbox established copying feasibility; full generation remains
+later work. Older dated sections below are historical, not current deployment policy.
+
 ## November 9 Naming and Review Policy
 
 Copied Form titles and Drive filenames will use `Student Name - Template Form Title`.

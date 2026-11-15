@@ -1,5 +1,23 @@
 # Results
 
+## November 15 Owner-Reported M2 Evidence
+
+- Two fictional student copies had intended names/questions and destination.
+- After manual publication, responses progressed 1/0 to 1/1, each answer only
+  in its assigned copy. Signed-out and external personal accounts could submit.
+- Latest original-template diagnostics all PASS; earlier failure cause unknown.
+- Successful-trial cleanup removed only generated copies and roster; template,
+  folder, control spreadsheet, and report remained intact.
+- A/B review edits and cancellation did not affect the other spreadsheet.
+- Owner confirmed canceling or finishing a review does not carry state/approval
+  into the next review. Only one operator uses the shared instance at a time.
+
+These are owner reports, not independent retests. Session reuse evidence does
+not establish preservation of production-generated outputs, which are not yet
+implemented. Hosted CI, historical log review, finishing commits, and remaining
+failure/cancellation evidence still require reconciliation before M2 closure.
+Earlier dated sections below preserve historical status.
+
 ## November 9 Review Checkpoint
 
 Owner reported successful review/approval, compact sidebar, and three-image

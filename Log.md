@@ -122,6 +122,12 @@ state at the time of that work. Remote issue and milestone setup remains pending
 
 ## Week 12: 2026-11-09 to 2026-11-15
 
+- November 15 follow-up: owner confirmed successful cleanup, A/B isolation, and
+  no review-state carryover after cancellation/completion. Deployment clarified
+  to one staff-operated control spreadsheet with one active operator. Updated
+  Wiki Home/Design/Results; #8/#10 tracking still needs deployment reconciliation.
+  No production session-output or concurrent-user guarantees claimed.
+
 - November 15 closeout review: owner confirmed two-student trial copies, names,
   folder placement, responses isolated at 1/0 then 1/1, and latest template
   checks all PASS. Signed-out and external personal-account submissions passed

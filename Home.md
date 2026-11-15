@@ -1,5 +1,11 @@
 # Student Roster Form Automation Wiki
 
+November 15 update: student IT staff use one shared control spreadsheet, one
+operator at a time. Owner-tested review reuse, cross-document isolation, and the
+two-student Google integration trial are recorded in Results. M2 closeout remains
+in progress; no milestone closure or date change is claimed. Older updates below
+are historical.
+
 November 9 checkpoint: review/approval, compact sidebar, and three-image batches
 are owner-tested. Latest exact-overlap skipping awaits confirmation. Form copying
 is next; M2/M3 remain incomplete and dates are unchanged. The November 8 status
