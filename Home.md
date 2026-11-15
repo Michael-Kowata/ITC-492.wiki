@@ -1,5 +1,13 @@
 # Student Roster Form Automation Wiki
 
+## M2 Accepted: November 15, 2026
+
+The owner accepted design/setup and technology-trial work in #8, #9, and #10,
+with an explicit exception for hosted CI blocked by account billing. The work
+was merged through PR #44 (b72df3d); weekly logs #23/#24 are complete.
+CI is not recorded as passed. See Results for evidence limits. Earlier status
+entries below are historical; final delivery remains December 7.
+
 November 15 update: student IT staff use one shared control spreadsheet, one
 operator at a time. Owner-tested review reuse, cross-document isolation, and the
 two-student Google integration trial are recorded in Results. M2 closeout remains

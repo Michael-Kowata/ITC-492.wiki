@@ -1,5 +1,21 @@
 # Results
 
+## M2 Acceptance and Exception: November 15, 2026
+
+Owner approved closing #8/#9/#10 and proceeding despite the GitHub billing
+restriction. Design, setup, and core technology feasibility are accepted for M2.
+Source checkpoint e93ae29 was merged through PR #44, merge b72df3d.
+239 assertions passed locally using injected V8 and mocked services; hosted
+Actions did not execute any tests because the account was billing-locked.
+This is an explicit CI exception, not a passing CI run.
+
+Owner evidence covers sidebar/OCR/review, two-student copying and response
+isolation, intended access, successful cleanup, A/B isolation, and review reuse.
+Live failure/cancellation cleanup, full quiz-setting fidelity, measured execution
+limits, production recovery, and another operator's first-use authorization are
+not newly established by acceptance. Existing evidence limits remain visible;
+production recovery and broader evaluation belong to later milestone work.
+
 ## November 15 Owner-Reported M2 Evidence
 
 - Two fictional student copies had intended names/questions and destination.

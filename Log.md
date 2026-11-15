@@ -134,6 +134,12 @@ not a claim that the later OCR or Form-copy implementation existed this week.
 
 ## Week 12: 2026-11-09 to 2026-11-15
 
+- M2 closeout acceptance, November 15: owner accepted #8/#9/#10 with hosted CI
+  billing exception. PR #44 merged source checkpoint e93ae29 as b72df3d.
+  Week 3/4 entries finalized in e86b202 and ba0537b. No hosted CI success claimed;
+  existing live-evidence limitations remain. Next: M3 acceptance review and later
+  production generation/recovery work. December 7 final target unchanged.
+
 - November 15 follow-up: owner confirmed successful cleanup, A/B isolation, and
   no review-state carryover after cancellation/completion. Deployment clarified
   to one staff-operated control spreadsheet with one active operator. Updated
