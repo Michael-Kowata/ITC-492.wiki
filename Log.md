@@ -122,6 +122,15 @@ state at the time of that work. Remote issue and milestone setup remains pending
 
 ## Week 12: 2026-11-09 to 2026-11-15
 
+- November 15 closeout review: owner confirmed two-student trial copies, names,
+  folder placement, responses isolated at 1/0 then 1/1, and latest template
+  checks all PASS. Signed-out and external personal-account submissions passed
+  under the organization's template settings. Earlier snapshot failure cause
+  is unknown. Related issues: #8, #9, #10.
+- Remaining: cleanup and independent-copy authorization/state checks, CI run,
+  historical log evidence and finishing commits. No milestone closure or date
+  changes claimed; final target remains December 7.
+
 - Interim entry, November 9; this is not a completed-week report.
 - Work: reconciled naming policy, owner-tested review/batch status, and paper;
   archived accumulated implementation in [cfdd35d](https://github.com/Michael-Kowata/ITC-492/commit/cfdd35d)

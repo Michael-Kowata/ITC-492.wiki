@@ -59,9 +59,11 @@ responder URLs, and partial status. Reconcile ambiguous creation results before
 retrying to avoid duplicate copies.
 
 Creating a form is distinct from publishing it and confirming intended respondent
-access. The owner confirmed OSHA-course learners may use personal Google accounts:
-require Google sign-in without a school-domain restriction. Test external personal
-accounts and signed-out behavior in M2. Do not silently
+access. November 15 clarification: the organization controls the standard
+template settings, not instructors. Preserve its access policy rather than
+imposing sign-in. The owner confirmed signed-out submissions without sign-in
+and external personal-account submissions. Required name/email questions provide
+self-reported identification, not authenticated identity. Do not silently
 widen access or publicly share the roster/folder. Link distribution stays with
 the operator's existing class workflow. Actual permissions, cleanup, cloud state,
 and retry mechanics remain M2 trials, not implemented behavior.
