@@ -50,23 +50,29 @@ owner described weeks 1-2 together; no finer daily breakdown is asserted.
 
 ## Week 4: 2026-09-14 to 2026-09-20
 
-- Work completed: repository deliverable scaffold (`b364de9`), roster automation
-  scope (`fea8fc1`), and obsolete README cleanup (`5e87f4d`). Prepared M1 proposal,
-  requirements, and detailed T01-T03 issue drafts; renamed the application folder.
-- Checks and evidence: documentation links and whitespace checked for the earlier
-  commits; current M1 checks are recorded in AGENT-LOG.md.
-- Blockers and schedule changes: GitHub authentication unavailable; remote issue
-  creation and wiki publication pending. Original M1 deadline passed; revised
-  schedule needs agreement. No earlier-week work is inferred from these changes.
-- Next steps: review M1 scope, confirm a synthetic input layout, restore GitHub
-  tracking, and run M2 OCR and Google integration experiments.
+Retrospective reviewed November 15 against repository commits dated in this
+reporting period (America/Los_Angeles). This records documentation/setup work,
+not a claim that the later OCR or Form-copy implementation existed this week.
 
-### Wiki Migration Follow-up
-
-GitHub authentication is now configured and the owner initialized the Wiki.
-Migrated Home, Log, Design, Results, Reading, and Appendix from the application
-repository to this Wiki. Earlier authentication blockers above describe the
-state at the time of that work. Remote issue and milestone setup remains pending.
+- Work: [deliverable scaffold, September 14](https://github.com/Michael-Kowata/ITC-492/commit/b364de9);
+  [individual-student Form scope, September 20](https://github.com/Michael-Kowata/ITC-492/commit/fea8fc1);
+  [obsolete README cleanup](https://github.com/Michael-Kowata/ITC-492/commit/5e87f4d);
+  [M1 proposal/requirements foundation](https://github.com/Michael-Kowata/ITC-492/commit/a873b2d).
+- Tracking setup: [published Wiki migration](https://github.com/Michael-Kowata/ITC-492/commit/c2a1394)
+  and [GitHub milestones/issues migration](https://github.com/Michael-Kowata/ITC-492/commit/6fa15d0)
+  were recorded September 20. The earlier authentication/publication blockers
+  were resolved during the period, not still pending at its end.
+- Checks: [cf83721](https://github.com/Michael-Kowata/ITC-492/commit/cf83721)
+  records seven remote milestone branches, 14 local Markdown links, and staged
+  whitespace verification. These are contemporaneous recorded checks, not
+  runtime tests rerun for this retrospective.
+- Review: [owner structure acceptance](https://github.com/Michael-Kowata/ITC-492/commit/0997db3)
+  and [Zoom baseline/workflow clarification](https://github.com/Michael-Kowata/ITC-492/commit/034d5e9).
+  Weekly tracking: [issue #24](https://github.com/Michael-Kowata/ITC-492/issues/24).
+- Schedule: original M1 target had passed; later replanning is recorded in the
+  timeline, not attributed to this week. No dates changed in this review.
+- Next steps at the time: validate the supported screenshot layout and conduct
+  OCR/Google integration trials. Current follow-up is M2 evidence/CI closeout.
 
 ## Week 5: 2026-09-21 to 2026-09-27
 
