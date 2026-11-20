@@ -1,5 +1,15 @@
 # Results
 
+## CI Verified: November 20, 2026
+
+Billing was resolved and both checkpoint e93ae29 runs now pass:
+[push check](https://github.com/Michael-Kowata/ITC-492/actions/runs/43771430365)
+and [PR check](https://github.com/Michael-Kowata/ITC-492/actions/runs/43771457473).
+The M2 CI exception below is historical, no longer the current checkpoint status.
+The merged-main run b72df3d had separately remained billing-blocked; a rerun
+was requested November 20 and also passed:
+[merged-main check](https://github.com/Michael-Kowata/ITC-492/actions/runs/43773008874).
+
 ## M2 Acceptance and Exception: November 15, 2026
 
 Owner approved closing #8/#9/#10 and proceeding despite the GitHub billing

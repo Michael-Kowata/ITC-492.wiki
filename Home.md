@@ -1,5 +1,9 @@
 # Student Roster Form Automation Wiki
 
+November 20 CI update: billing resolved; the e93ae29 push and PR checks now
+pass. The earlier M2 CI exception is historical, not the current checkpoint
+status. See Results for linked runs and separate merged-main verification.
+
 ## M2 Accepted: November 15, 2026
 
 The owner accepted design/setup and technology-trial work in #8, #9, and #10,
