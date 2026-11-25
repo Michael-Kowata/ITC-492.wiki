@@ -76,17 +76,38 @@ not a claim that the later OCR or Form-copy implementation existed this week.
 
 ## Week 5: 2026-09-21 to 2026-09-27
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+Retrospective reviewed November 25 against commits dated within this period
+(America/Los_Angeles). This is planning/documentation evidence, not runtime implementation.
+
+- Work: [Apps Script/sidebar baseline](https://github.com/Michael-Kowata/ITC-492/commit/97892e0),
+  [owner acceptance](https://github.com/Michael-Kowata/ITC-492/commit/5a98a41),
+  and [semester/repository timeline clarification](https://github.com/Michael-Kowata/ITC-492/commit/f3dd70a).
+- Checks recorded at the time: 14 local Markdown links, repository/Wiki whitespace,
+  published Wiki design, and baseline scope review. No runtime tests claimed.
+- Tracking: [#25](https://github.com/Michael-Kowata/ITC-492/issues/25);
+  baseline #6, tracking #7, technology trial #9.
+- Blockers/schedule: OCR validation remained future trial work. Distinguished
+  semester planning dates from September 14 repository creation; no November
+  implementation or later deadline changes are backdated here.
+- Next steps at the time: prepare the proposal presentation and validate OCR
+  and Google integration against the accepted sidebar workflow.
 
 ## Week 6: 2026-09-28 to 2026-10-04
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+Retrospective reviewed November 25 against September 28 commits.
+
+- Work: [proposal presentation preparation](https://github.com/Michael-Kowata/ITC-492/commit/a1ce678)
+  and [PR #40 integration](https://github.com/Michael-Kowata/ITC-492/pull/40),
+  merge [e8fa005](https://github.com/Michael-Kowata/ITC-492/commit/e8fa005).
+- Checks recorded at the time: eight slides, navigation elements, print CSS,
+  and staged whitespace. Browser rendering was unavailable, not claimed passed.
+- Tracking: [#26](https://github.com/Michael-Kowata/ITC-492/issues/26), presentation #35.
+- Blockers/schedule: September 28 presentation date was confirmed, but delivery
+  was pending in the commit. Later owner-reported success is separate evidence;
+  exact delivery date is not inferred from the preparation date.
+- Next steps at the time: deliver the proposal, capture feedback, and proceed
+  with technology trials. No new runtime results or milestone completion claimed
+  for this historical period.
 
 ## Week 7: 2026-10-05 to 2026-10-11
 
