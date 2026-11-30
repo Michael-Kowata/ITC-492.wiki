@@ -1,5 +1,12 @@
 # Student Roster Form Automation Wiki
 
+November 29 closeout: M4 complete. #13/#14 accepted and merged, including
+automatic publication, isolated responses, readable names and per-run subfolders.
+Weeks 7/8 now record no work logged after historical review. Only proposal and
+final presentations are required; #36 removed from scope, not delivered.
+Next: M5 link matching/recovery. December 7 final target unchanged.
+Older checkpoints below remain historical.
+
 November 20 CI update: billing resolved; the e93ae29 push and PR checks now
 pass. The earlier M2 CI exception is historical, not the current checkpoint
 status. See Results for linked runs and separate merged-main verification.

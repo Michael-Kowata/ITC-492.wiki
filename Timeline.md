@@ -33,7 +33,7 @@ attention; any scope or date changes must be recorded explicitly.
 | M1 | Scope and project foundation | 2026-09-14 | 2026-10-28 | Completed; actual end |
 | M2 | Design and technology trials | 2026-10-29 | 2026-11-04 | Planned |
 | M3 | Screenshot extraction and review | 2026-11-05 | 2026-11-11 | Planned |
-| M4 | Sheet and individual form creation | 2026-11-12 | 2026-11-18 | Planned |
+| M4 | Sheet and individual form creation | 2026-11-12 | 2026-11-18 | Completed November 29; historical target retained |
 | M5 | Link matching and recovery | 2026-11-19 | 2026-11-25 | Planned |
 | M6 | Evaluation and documentation | 2026-11-26 | 2026-12-02 | Planned |
 | M7 | Final delivery | 2026-12-03 | 2026-12-07 | Planned |
@@ -74,8 +74,10 @@ the revised milestone windows do not redefine those weeks. Add dated progress
 entries for continued work after the semester rather than backdating old entries.
 
 The proposal presentation was scheduled for September 28 and later reported
-successful; its actual delivery date was not separately supplied. Progress and
-final presentation dates must be confirmed independently of development targets.
+successful; its actual delivery date was not separately supplied. November 29:
+owner clarified only proposal and final talks are required; #36 removed from
+scope, not delivered. Confirm the final talk date independently. M4 closed after
+implementation acceptance and weeks 7/8 log review; December 7 remains final delivery.
 
 ## Live Tracking
 

@@ -1,5 +1,16 @@
 # Results
 
+## M4 Accepted: November 29, 2026
+
+PR #53 merged as [29ed977](https://github.com/Michael-Kowata/ITC-492/commit/29ed977).
+Owner confirmed distinct Forms, preserved questions, titles/filenames, correct
+links, independent responses at 1/0 then 1/1, original unchanged, repeat-run reuse,
+subfolders, automatic publication and duplicate-name/stale-approval checks.
+344 mocked assertions passed; hosted push and PR checks passed. Broader recovery,
+scale and account-type coverage remain limitations. See the
+[acceptance record](https://github.com/Michael-Kowata/ITC-492/blob/main/docs/student-forms-trial.md).
+Only proposal and final talks remain required; progress talk was not delivered.
+
 ## CI Verified: November 20, 2026
 
 Billing was resolved and both checkpoint e93ae29 runs now pass:

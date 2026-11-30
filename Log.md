@@ -111,17 +111,23 @@ Retrospective reviewed November 25 against September 28 commits.
 
 ## Week 7: 2026-10-05 to 2026-10-11
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+- Retrospective reviewed November 29: no work logged. No repository commits
+  found in this reporting window and no other work evidence supplied. This is
+  not proof that no offline activity occurred.
+- Tracking: [#27](https://github.com/Michael-Kowata/ITC-492/issues/27).
+- Checks: repository history reviewed; no contemporary runtime results claimed.
+- Blockers/schedule: none recorded for this period; dates unchanged.
+- Next steps at the time: not recorded. Current M4 closeout is not backdated.
 
 ## Week 8: 2026-10-12 to 2026-10-18
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+- Retrospective reviewed November 29: no work logged. No repository commits
+  found in this reporting window and no other work evidence supplied. This is
+  not proof that no offline activity occurred.
+- Tracking: [#28](https://github.com/Michael-Kowata/ITC-492/issues/28).
+- Checks: repository history reviewed; no contemporary runtime results claimed.
+- Blockers/schedule: none recorded for this period; dates unchanged.
+- Next steps at the time: not recorded. Current M4 closeout is not backdated.
 
 ## Week 9: 2026-10-19 to 2026-10-25
 
