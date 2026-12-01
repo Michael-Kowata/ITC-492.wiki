@@ -1,5 +1,16 @@
 # Results
 
+## M5 Closeout: November 30, 2026
+
+Every small-test-roster link opened for a student-representative account and
+matched its Form (#15). PR #56 merged as 815655b; 399 mocked assertions passed,
+with passing hosted push/PR checks. Owner verified partial-run retry produced
+three copies, preserving the first ID/response without an extra subfolder.
+Changed-review controls were disabled with the existing copy retained; literal
+Not approved label was not observed. Unknown outcomes still require inspection;
+no live service-failure injection or universal account access is claimed.
+See [recovery evidence](https://github.com/Michael-Kowata/ITC-492/blob/main/docs/recovery-trial.md).
+
 ## M4 Accepted: November 29, 2026
 
 PR #53 merged as [29ed977](https://github.com/Michael-Kowata/ITC-492/commit/29ed977).

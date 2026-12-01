@@ -131,17 +131,33 @@ Retrospective reviewed November 25 against September 28 commits.
 
 ## Week 9: 2026-10-19 to 2026-10-25
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+- Retrospective reviewed November 30: no work logged. No repository commits
+  found in this reporting window, and no other work evidence supplied. This
+  does not prove absence of offline activity.
+- Tracking: [#29](https://github.com/Michael-Kowata/ITC-492/issues/29).
+- Checks: repository history reviewed; no contemporary runtime results claimed.
+- Blockers/schedule: none recorded for this period; no dates changed by this review.
+- Next steps at the time: not recorded. M5 closeout belongs to November 30.
 
 ## Week 10: 2026-10-26 to 2026-11-01
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+- Retrospective reviewed November 30 against repository history. Documentation
+  and design work, not evidence of later OCR/Form generation implementation.
+- Work: [expanded proposal paper](https://github.com/Michael-Kowata/ITC-492/commit/f66863b),
+  [OCR research and citations](https://github.com/Michael-Kowata/ITC-492/commit/b50c7ec),
+  [split LaTeX sections](https://github.com/Michael-Kowata/ITC-492/commit/6c7b50e),
+  [proposal report/M1 completion](https://github.com/Michael-Kowata/ITC-492/commit/1364f26).
+- Design: [template/folder workflow](https://github.com/Michael-Kowata/ITC-492/commit/42ab41e),
+  [learner access clarification](https://github.com/Michael-Kowata/ITC-492/commit/83fb795),
+  [guided interface requirements](https://github.com/Michael-Kowata/ITC-492/commit/f7b8b62).
+- Recorded checks: citation keys resolved/unique, LaTeX environment balance,
+  requirement ordering and whitespace. These are historical recorded checks,
+  not tests rerun now. PDF compilation and runtime/usability tests not claimed.
+- Schedule: [initial rebaseline](https://github.com/Michael-Kowata/ITC-492/commit/80bf846)
+  then [December 7 final baseline](https://github.com/Michael-Kowata/ITC-492/commit/dc3b5c3).
+  Historical independent-copy/sign-in assumptions were revised later, not here.
+- Next steps at the time: M2 technology trials and implementation feasibility.
+  Tracking: [#30](https://github.com/Michael-Kowata/ITC-492/issues/30).
 
 ## Week 11: 2026-11-02 to 2026-11-08
 

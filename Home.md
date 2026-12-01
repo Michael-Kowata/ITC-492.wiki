@@ -1,5 +1,11 @@
 # Student Roster Form Automation Wiki
 
+November 30: M5 complete. Respondent links accepted (#15); recovery PR #56 merged
+as 815655b with passing CI. Owner verified retry from 1/3 to three copies without
+duplicate folder or lost response, and changed-review approval guards. Unknown
+creation outcomes remain blocked for inspection. Weeks 9/10 reviewed below in Log.
+Next: M6 evaluation/documentation; final delivery December 7 unchanged.
+
 November 29 closeout: M4 complete. #13/#14 accepted and merged, including
 automatic publication, isolated responses, readable names and per-run subfolders.
 Weeks 7/8 now record no work logged after historical review. Only proposal and
