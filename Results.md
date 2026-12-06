@@ -1,5 +1,15 @@
 # Results
 
+## M6 Closeout: December 6
+
+Owner-reported developer run: approximately 5:50, two manual edits, 17 Forms,
+no errors/help. Earlier OCR evidence remains 18/19 display-row matches, not a new
+accuracy measurement. Clean installation and disposable cleanup accepted; original
+template/control Sheet/parent folder/unrelated files retained. Independent operator
+unavailable; earlier unrecorded peer demo is not usability evidence. Owner approved
+this explicit deferral for project closeout, not as a passed test or course waiver.
+See repository docs/evaluation-results.md and docs/operator-guide.md for limitations.
+
 ## M5 Closeout: November 30, 2026
 
 Every small-test-roster link opened for a student-representative account and

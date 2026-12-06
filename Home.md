@@ -1,5 +1,10 @@
 # Student Roster Form Automation Wiki
 
+December 6: M6 closed with an explicit limitation: independent-operator usability
+was not tested; owner approved deferral, not a pass or course-rubric waiver.
+Recorded 5:50 developer-run timing, two edits, 17 Forms, successful clean install
+and disposable cleanup. Weeks 11/12 reviewed. Next M7, final target December 7.
+
 November 30: M5 complete. Respondent links accepted (#15); recovery PR #56 merged
 as 815655b with passing CI. Owner verified retry from 1/3 to three copies without
 duplicate folder or lost response, and changed-review approval guards. Unknown

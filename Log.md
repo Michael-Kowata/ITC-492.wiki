@@ -161,6 +161,10 @@ Retrospective reviewed November 25 against September 28 commits.
 
 ## Week 11: 2026-11-02 to 2026-11-08
 
+Closeout reviewed December 6 for #31 against commit 0476263 and merge 263fbbe.
+The checkpoint below records actual evidence for this period. Its checks were
+not rerun for this retrospective; December evaluation is not attributed here.
+
 - November 8 checkpoint: sidebar upload and Cloud Vision OCR are implemented;
   the owner reported successful testing and supplied raw output.
 - Evidence: [checkpoint 0476263](https://github.com/Michael-Kowata/ITC-492/commit/0476263),
@@ -176,6 +180,12 @@ Retrospective reviewed November 25 against September 28 commits.
   independent-copy checks. No Form generation or automatic attendance correction yet.
 
 ## Week 12: 2026-11-09 to 2026-11-15
+
+Closeout reviewed December 6 for #32 against cfdd35d, f581525, e93ae29 and
+merge b72df3d. Earlier interim notes below are chronological evidence, not current
+open tasks. By the period's end the M2 trial and owner acceptance were recorded;
+hosted CI billing was still an exception (resolved November 20, outside this week).
+Current follow-up is M7; no December work is backdated into this period.
 
 - M2 closeout acceptance, November 15: owner accepted #8/#9/#10 with hosted CI
   billing exception. PR #44 merged source checkpoint e93ae29 as b72df3d.
