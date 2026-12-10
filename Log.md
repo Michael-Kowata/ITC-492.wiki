@@ -220,14 +220,23 @@ Current follow-up is M7; no December work is backdated into this period.
 
 ## Week 13: 2026-11-16 to 2026-11-22
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+- Retrospective reviewed December 10 from repository history; [issue #33](https://github.com/Michael-Kowata/ITC-492/issues/33).
+- Work: November 20 M2 documentation update [f8c1874](https://github.com/Michael-Kowata/ITC-492/commit/f8c1874), merged in [PR #45](https://github.com/Michael-Kowata/ITC-492/pull/45).
+- Checks: hosted CI billing block resolved; [merged-main run](https://github.com/Michael-Kowata/ITC-492/actions/runs/43773008874) passed. Mock results do not establish live Google behavior.
+- Blockers/schedule: the earlier CI exception was resolved, not retained as a passing-test exception. No additional schedule change established by this review.
+- Next steps at the time: screenshot-extraction and roster-review acceptance in M3.
 
 ## Week 14: 2026-11-23 to 2026-11-29
 
-- Work completed and issue/commit links: pending
-- Checks and evidence: pending
-- Blockers and schedule changes: pending
-- Next steps: pending
+- Retrospective reviewed December 10 from repository history; [issue #34](https://github.com/Michael-Kowata/ITC-492/issues/34).
+- Work: November 25 screenshot acceptance [e286916](https://github.com/Michael-Kowata/ITC-492/commit/e286916) and review acceptance [8d9c2f4](https://github.com/Michael-Kowata/ITC-492/commit/8d9c2f4); November 28 output roster [2212ecb](https://github.com/Michael-Kowata/ITC-492/commit/2212ecb); November 29 Form generation [1a6b7ed](https://github.com/Michael-Kowata/ITC-492/commit/1a6b7ed), merged in [PR #53](https://github.com/Michael-Kowata/ITC-492/pull/53).
+- Checks: owner confirmed JPEG and graceful invalid-image handling, 17 reviewed students (2 in-person/15 online), duplicate-name warning and keyboard operation. Generation acceptance covered distinct copies, naming, response isolation and repeat-run preservation; the generation checkpoint recorded 344 mocked assertions, not 399 at this date.
+- Respondent links: [43e9b61](https://github.com/Michael-Kowata/ITC-492/commit/43e9b61), merged in [PR #55](https://github.com/Michael-Kowata/ITC-492/pull/55), records every-link access and matching in the small roster using a student-representative account.
+- Blockers/scope: [M4 closeout](https://github.com/Michael-Kowata/ITC-492/commit/d3ea19d) records removal of the third/progress presentation requirement; it was not delivered. Final delivery target remained December 7.
+- Next steps at the time: progress inspection and interrupted-generation recovery. November 30 recovery and December evaluation/paper work are outside this reporting period.
+
+## December Continuation: Final Delivery
+
+- Recorded December 10: owner confirmed the final presentation was delivered December 7 with the repository open, showing issues, milestones and pull requests.
+- Owner reported a compiled, reviewed 26-page paper on December 10; final label edits require recompilation. This is owner-reported review, not independent PDF inspection.
+- Final paper additions and release packaging are in progress. December 8-10 writing is recorded after the original December 7 target, not backdated. Release publication remains pending.
