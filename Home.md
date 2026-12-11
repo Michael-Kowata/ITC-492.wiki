@@ -1,5 +1,13 @@
 # Student Roster Form Automation Wiki
 
+December 10: final delivery completed as [v1.0.0](https://github.com/Michael-Kowata/ITC-492/releases/tag/v1.0.0),
+from merged PR #60 (`d08028472e09d8122fcd33d4ed7d24afa8dfc72f`). Final 26-page
+paper and complete source/slide archive are attached. Presentation delivered
+December 7 with repository open showing issues, milestones and pull requests.
+Weekly logs #33/#34 reviewed and closed. M7 closes December 10; original December
+7 target is retained as history. Independent usability remains explicitly untested.
+
+
 December 6: M6 closed with an explicit limitation: independent-operator usability
 was not tested; owner approved deferral, not a pass or course-rubric waiver.
 Recorded 5:50 developer-run timing, two edits, 17 Forms, successful clean install

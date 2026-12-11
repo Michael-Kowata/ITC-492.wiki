@@ -36,7 +36,7 @@ attention; any scope or date changes must be recorded explicitly.
 | M4 | Sheet and individual form creation | 2026-11-12 | 2026-11-18 | Completed November 29; historical target retained |
 | M5 | Link matching and recovery | 2026-11-19 | 2026-11-25 | Completed November 30; historical target retained |
 | M6 | Evaluation and documentation | 2026-11-26 | 2026-12-02 | Closed December 6; independent usability deferred, not passed |
-| M7 | Final delivery | 2026-12-03 | 2026-12-07 | Planned |
+| M7 | Final delivery | 2026-12-03 | 2026-12-07 | Closed December 10; presentation December 7, paper/release December 10 |
 
 M1's current date reflects actual completion retrospectively; it is not a claim
 that its original deadline was met. M2 trials cover Apps Script sidebar upload,
